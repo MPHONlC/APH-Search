@@ -1,0 +1,17 @@
+libraries = {
+    "LibAPH",
+}
+
+globals = {
+    "APHSearchCore",
+}
+
+other_addon_globals = {
+    "IIFA_GUI",
+}
+
+reviewed_id64 = {
+    "UTILS/Travel.lua:GetFriendCharacterInfo",
+    "UTILS/Travel.lua:GetGuildMemberCharacterInfo",
+    "CORE/APH-Search.lua:CanCommunicateWith",
+}
