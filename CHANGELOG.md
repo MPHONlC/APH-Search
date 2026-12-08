@@ -1,4 +1,4 @@
-### Version 2026.12.08.22.04 [ December 8th 2026 ]
+### Version 2026.12.08.22.31 [ December 8th 2026 ]
 *   **Search:**
     *   Added Subclassing scope: every class, skill line and skill under Skills, Subclassing, unlocked or not.
     *   Subclassing matches class, skill line and skill names and descriptions, plus each one's class and line.
