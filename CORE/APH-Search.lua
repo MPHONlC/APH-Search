@@ -228,7 +228,7 @@ function SS.L(key, ...)
 	return text
 end
 
-SS.VERSION = "2026.12.08.22.55"
+SS.VERSION = "2026.12.09.01.04"
 SS.KEYBIND_LAYER = "APH-Search"
 
 local DEFAULTS = {
