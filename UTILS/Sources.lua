@@ -519,10 +519,6 @@ do
 		{
 			label = SS.L("GOLDEN_PURSUITS"),
 			where = SS.L("GROUP_AND_ACTIVITY_FINDER"),
-			available = function()
-				return PROMOTIONAL_EVENT_MANAGER ~= nil
-					and type(PROMOTIONAL_EVENT_MANAGER.ShowPromotionalEventScene) == "function"
-			end,
 			action = function()
 				PROMOTIONAL_EVENT_MANAGER:ShowPromotionalEventScene()
 				return true
@@ -553,7 +549,7 @@ do
 			end
 
 			for _, entry in ipairs(MENU_ACTIONS) do
-				if entry.available() then
+				if not entry.available or entry.available() then
 					rows[#rows + 1] = {
 						label = entry.label,
 						detail = entry.where,

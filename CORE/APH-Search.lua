@@ -1749,7 +1749,7 @@ do
 	local function RevealOutfitStyle(collectibleData)
 		local ZO_OUTFIT_MANAGER = ZO_OUTFIT_MANAGER
 		local panel = ZO_OUTFIT_STYLES_PANEL_KEYBOARD
-		if not collectibleData:IsUnlocked() and ZO_OUTFIT_MANAGER and not ZO_OUTFIT_MANAGER:GetShowLocked() then
+		if not collectibleData:IsUnlocked() and not ZO_OUTFIT_MANAGER:GetShowLocked() then
 			ZO_OUTFIT_MANAGER:SetShowLocked(true)
 		end
 		local dropdown = panel.typeFilterDropDown

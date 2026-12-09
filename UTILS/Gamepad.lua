@@ -534,7 +534,7 @@ local function OutfitEntry(book, collectible)
 end
 
 local function BrowseToOutfitStyle(collectible)
-	if collectible:IsLocked() and ZO_OUTFIT_MANAGER and not ZO_OUTFIT_MANAGER:GetShowLocked() then
+	if collectible:IsLocked() and not ZO_OUTFIT_MANAGER:GetShowLocked() then
 		ZO_OUTFIT_MANAGER:SetShowLocked(true)
 	end
 	local book = GAMEPAD_COLLECTIONS_BOOK
