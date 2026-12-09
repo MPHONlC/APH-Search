@@ -1,3 +1,7 @@
+### Version 2026.12.09.08.13 [ December 9th 2026 ]
+*   **Search:**
+    *   Removed extra checks for the outfit and Golden Pursuits screens.
+
 ### Version 2026.12.09.01.04 [ December 9th 2026 ]
 *   **Search:**
     *   Added Subclassing scope: every class, skill line and skill under Skills, Subclassing, unlocked or not.
