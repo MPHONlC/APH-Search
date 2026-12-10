@@ -1,0 +1,127 @@
+name: "\u2705 APH-Search Test Checklist (PC)"
+description: Run through APH-Search's PC test checklist and report results
+title: '[TEST][PC] '
+labels:
+- testing
+assignees:
+- MPHONlC
+body:
+- type: markdown
+  attributes:
+    value: Thanks for testing **APH-Search** on PC! Check off everything you actually tested and confirmed working. Anything broken or partly working, describe it in the notes field at the end instead of checking it off.
+- type: input
+  id: version
+  attributes:
+    label: Add-on version
+    placeholder: e.g. 2026.09.29.21.48
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Platform
+    options:
+    - PC (NA)
+    - PC (EU)
+    - PC (PTS)
+  validations:
+    required: true
+- type: checkboxes
+  id: pc_tests
+  attributes:
+    label: PC tests confirmed working
+    options:
+    - label: 'Open: Press Alt+S, then /fs, then pick Search in the game menu.'
+    - label: 'Prefilled search: Type /fs camera. Then type /fs with nothing after it twice.'
+    - label: 'Search: Type ''camera''.'
+    - label: 'Jump highlight: Pick a setting result.'
+    - label: 'Recent searches: Search a few different words, close the bar and open it again.'
+    - label: 'Scopes: Press Tab a few times; right-click the scope label.'
+    - label: 'Scope settings: Settings > What gets searched: untick a scope.'
+    - label: 'Scope ticks: Open What gets searched and look at every tick: Settings, Keybinds, Add-ons, Add-on Settings, Commands, Menus, Achievements, Quests, Antiquities, Map, Wayshrines, Dungeons, Arenas, Trials, Houses, Skills, Subclassing, Champion, Titles, Emotes, Help, Items, Set Items, Collectibles, Allies, Tools, Outfit Styles, Friends, Leaderboards, Crown Store, Lore Library, Tamriel Tomes, Guilds, Tales of Tribute.'
+    - label: 'Keybinds: Search a keybind name (for example ''jump'').'
+    - label: 'Default search key: After updating, open Controls, Keybindings, APH-Search. Change Search to another key, /reloadui and look again.'
+    - label: 'Add-ons: Scope Add-ons: search an add-on.'
+    - label: 'Add-on settings: Scope Add-on Settings: search a setting from another add-on.'
+    - label: 'Commands: Scope Commands: search ''alc''.'
+    - label: 'Menus: Search ''inventory'' in Menus.'
+    - label: 'Achievements: Search an achievement name.'
+    - label: 'Quests: Search a quest you have; pick it.'
+    - label: 'Antiquities: Scope Antiquities: search an antiquity.'
+    - label: 'Map: Search a wayshrine, dungeon, trial and house.'
+    - label: 'Map mark settings: Set Map mark to Rounded shape, then Waypoint only. Set Map mark color to a color, Random and Rainbow. Untick Animate the map mark. Search a wayshrine after each.'
+    - label: 'Skills: Search a skill, then the name of one of your skill lines, then your class name.'
+    - label: 'Champion: Search a champion star and pick it, with the mouse and then in gamepad mode.'
+    - label: 'Collections: Search a collectible, ally, tool, outfit style.'
+    - label: 'Set Items: Search ''veiled'', then ''spell damage''.'
+    - label: 'Items: Search an item in your bag and in the craft bag.'
+    - label: 'Emotes: Search an emote; pick it.'
+    - label: 'Friends: Search a friend; whisper, then invite.'
+    - label: 'Commands and whisper in gamepad mode: In gamepad mode, search ''alc'' and pick a slash command. Then search an online friend and pick Whisper.'
+    - label: 'Gamepad Options: In gamepad mode, open search and look at the key hints, then press Y.'
+    - label: 'Gamepad Options ticks: In Options, tick and untick Fuzzy matching and one scope tick, then press B.'
+    - label: 'Gamepad Options groups: In Options, open Map under Turn scopes on or off, untick Dungeons and press B.'
+    - label: 'Gamepad Options active scope: In Options, choose Active scope and pick Settings.'
+    - label: 'Gamepad Options recent: Clear the text box, press Y and pick a recent search.'
+    - label: 'Gamepad Options jumps: In gamepad mode, in Options, press and then hold the right trigger, then the left trigger. Then hold down and up on the D-pad.'
+    - label: 'Gamepad completion: In gamepad mode, search a word, then open search again and type its first letters. Tap RT, then hold RT, then press X. Read the Suggest as you type tooltip, then turn it off and try again.'
+    - label: 'How it works in gamepad mode: In gamepad mode, open Add-On Settings, APH-Search, and move over Match tooltips and descriptions, then over the setting after it.'
+    - label: 'Leaderboards: Search a leaderboard.'
+    - label: 'Help / Crown: Search a help topic and a Crown Store item.'
+    - label: 'Titles: Search a title you own; pick it.'
+    - label: 'Chat messages: Pick a title you own, clear it, pick a quest with none tracked, and pick something that cannot be opened.'
+    - label: 'Bar drag and reset: Drag the search bar to a corner, reload, then press Reset Bar Position.'
+    - label: 'Bar spot per mode: Move the search bar in keyboard mode. Switch to gamepad mode, move it somewhere else, then switch back and forth and /reloadui.'
+    - label: 'Bar opacity: Move the Bar opacity slider from 0 to 100.'
+    - label: 'Match tooltips: Turn Match tooltips and descriptions off and search a word only found in a description.'
+    - label: 'Prefer instant results: Turn Prefer instant results on and off and run a first search of a big scope (Items or Set Items).'
+    - label: 'Offer to travel: Turn Offer to travel from the map off and pick a quest, wayshrine and house.'
+    - label: 'Jumps to players: Untick Jumps to players and friends'' houses. Search a friend''s name, then in:@ and their name, then pick a quest in a zone where you have no wayshrine but a friend is there. Tick it again.'
+    - label: 'Blink what you picked: Untick Blink what you picked. Pick a setting result, then a champion star. Tick it and do the same.'
+    - label: 'Jump to menu entries: Untick Jump to menu entries. Pick a skill, a champion star and an achievement result. Tick it again and do the same.'
+    - label: 'Jump to map spots: Untick Jump to map spots. Pick a wayshrine result and a quest result. Tick it again and do the same.'
+    - label: 'Reset: Change several settings, then press Reset to Defaults.'
+    - label: 'Bug Report button: Open the add-on''s settings and look at the top, then press BUG REPORT.'
+    - label: 'Background index: Log in, leave search closed and stay out of combat for 2 minutes, watching the frame rate. Then open search and search All.'
+    - label: 'Background index switch: Turn off Build the index in the background, /reloadui and stay out of combat for 2 minutes, watching the frame rate, then search All. Close search and turn it on again.'
+    - label: 'Cleanup: Close the bar after a big search.'
+    - label: 'Library Warning: On a fresh install (never seen this warning before), disable LibAddonMenu-2.0 (PC) or LibHarvensAddonSettings (console), then open Settings or reload twice in a row.'
+    - label: 'Way into a zone: wayshrine: Search a place in a zone where you have discovered a wayshrine (for example Mournhold) and pick it.'
+    - label: 'Way into a zone: people: Search a place in a zone where you know no wayshrine but a friend, group member or guildmate is there, and pick it.'
+    - label: 'Way into a zone: house and dungeon: Search a place in a zone where you know no wayshrine and nobody you know is there, but you own or have visited a house, or found a dungeon or trial.'
+    - label: 'No way into a zone: Search a place in a zone where you have nothing at all (for example Shornhelm with no wayshrine, nobody there, no house or dungeon) and pick it.'
+    - label: 'Map on another zone: Stand in Vivec City, search Mournhold and pick it, close the map, then open it again while it still shows Deshaan. Then switch it to Vvardenfell.'
+    - label: 'Clear recent searches: Search a few words, open the search bar''s list (down arrow on an empty box) and click the small bin icon on the RECENT header.'
+    - label: 'Chat notes off: Turn off Chat Logs, then search a place you have no way into.'
+    - label: 'No tooltips: Hover over every setting on the APH-Search settings panel.'
+    - label: 'Dangerous buttons: Hover the warning icons next to Reset Bar Position and Reset to Defaults, then click one.'
+    - label: 'Hidden collectible: In Collections turn off Show Locked, then search a locked collectible and pick it.'
+    - label: 'Subclassing: Search a skill line of a class you are not (for example grave lord), then one of its skills, then a few words from that skill''s description. Pick each result.'
+    - label: 'Advanced search: scope: Type in:quests and a word from a quest you have. Then type in:qeusts and the same word.'
+    - label: 'Advanced search: filters: Type in:achievements:dungeons assassin. Then type in:tomes:weekly. Then type in:quests: and the level of a quest you have, such as in:quests:50.'
+    - label: 'Advanced search: name or description: Type in:achievements:desc and a word found only in an achievement''s description. Then type in:achievements:name and the same word.'
+    - label: 'Quotes, minus and OR: Search "master angler" with the quotes, then in:achievements assassin -grotto, then angler OR delver.'
+    - label: 'Visit a residence: Type in:@ followed by a friend''s account name and pick the result. Then do the same with an account that is not on your friends list.'
+    - label: 'Scope turned off: Untick Lore Library under What gets searched, then type in:lore and a word. Pick the result.'
+    - label: 'Allow typos: Search bal foyne. Then turn Allow typos off and search it again.'
+    - label: 'Advanced search off: Turn Advanced search off, then search in:quests and a word from a quest you have.'
+    - label: 'Lore Library: Search the title of a lore book you have found, then one you have not found yet. Pick the first.'
+    - label: 'Tamriel Tomes: Search a current Tamriel Tomes challenge, then type in:tomes:completed. Pick a challenge.'
+    - label: 'Guilds: In a guild whose message of the day or About Us has a house link, type in:guilds. Pick a result.'
+    - label: 'Tales of Tribute: Search a patron you own, then a card effect such as draw. Pick each.'
+    - label: 'Friend residence: Search a friend who is offline and pick Visit Primary Residence.'
+    - label: 'Steps, criteria and hints: Search a step of a quest you have, an achievement criterion, a lore entry of an antiquity you have unlocked, a collectible''s hint, the quest name of a story (for example a DLC under Stories) and a few words from an item''s description.'
+    - label: 'Search operators: Open the settings and read Search operators under Allow typos.'
+    - label: 'House filters: Type in:housing, then in:housing:primary, then in:housing:weather.'
+    - label: 'Search the bank: Search an item that is only in your bank. Turn on Search the bank, search it again and pick it. Then turn it off.'
+    - label: 'Class Mastery: With a class skill line at max rank, so Class Mastery shows under Skills, search class mastery and pick it, then pick one of its skills. Then swap one of your class skill lines for another class''s line in Subclassing and pick both again. Then switch to controller mode and pick both.'
+    - label: 'Background index, early open: Open search within 30 seconds of logging in, then search All.'
+    - label: 'Command owner: Scope Commands: type a slash and the name of another author''s add-on you have installed, such as its folder name or title.'
+    - label: 'Hold trigger: In controller mode, hold the left trigger 1 second (out of combat, no menu open).'
+    - label: 'Recent searches kept: Run 55 different searches, then open the recent list.'
+- type: textarea
+  id: notes
+  attributes:
+    label: Anything broken, partly working, or not tested
+    description: 'One line per issue: which test, what happened instead of Expected.'
+    placeholder: 'e.g. PC-L-04 Bug report: popup opened but API version line was blank'
